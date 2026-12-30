@@ -68,7 +68,9 @@ The code is free to use under the [MIT License](LICENSE).
 
 <div align="center">
 
-Made by **[Ahmad Hussain](https://knowahmad.meshid.online)**
+Made by **[Ahmad Hussain](https://meshid.online/ahm19)**
+You can pay a visit to **[MESHID](https://meshid.online)**
+My portfolio **[Ahmad Hussain](https://knowahmad.meshid.online)**
 
 ⭐ If this template helps you, give the repo a star!
 
