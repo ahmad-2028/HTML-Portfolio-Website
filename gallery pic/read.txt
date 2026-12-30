@@ -1,0 +1,20 @@
+GALLERY IMAGE INSTRUCTIONS
+
+1. Place all gallery images inside this folder: "gallery pic".
+2. The gallery displays 33 image positions. To keep the setup simple, rename your images with consecutive numbers: 1, 2, 3, 4, and so on, up to 33.
+3. Use one of these supported file extensions:
+   - .jpg
+   - .jpeg
+   - .png
+
+Examples:
+   1.jpg
+   2.png
+   3.jpeg
+   4.jpg
+
+4. Use 1.jpg for the first featured picture, 2.jpg for the second, 3.jpg for the third, and continue in the same way. Do not use old or random names.
+5. Open gallery.html and replace "Picture Headline" with the headline you want for each picture.
+6. Replace "Your Picture Details" with the description you want for that picture.
+7. The first 7 pictures appear in the large detail sections. Pictures 8 through 33 appear in the gallery grid.
+8. Remove or replace any old image files before adding the new set.

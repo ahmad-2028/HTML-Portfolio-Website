@@ -1,0 +1,4 @@
+your slides here for home page
+7 slides 
+place in this folder and rename them (must)
+1.jpg 2.jpg ---- 7.jpg
