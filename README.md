@@ -69,9 +69,9 @@ The code is free to use under the [MIT License](LICENSE).
 <div align="center">
 
 Made by **[Ahmad](https://meshid.online/ahm19)** <br>
-You can pay a visit to **[MESHID](https://meshid.online)** <br>
+You can pay a visit to my NFC Business **[MESHID](https://meshid.online)** <br>
 My portfolio **[Ahmad Hussain](https://knowahmad.meshid.online)** <br>
-If you like and use my work, **[Support](https://supportkori.com/ahm27)** ME🌷 <br>
+If you like and use my work, **[Support ME](https://supportkori.com/ahm27)** 🌷 <br>
 ⭐ If this template helps you, give the repo a star!
 
 </div>
