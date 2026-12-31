@@ -71,7 +71,7 @@ The code is free to use under the [MIT License](LICENSE).
 Made by **[Ahmad](https://meshid.online/ahm19)**
 You can pay a visit to **[MESHID](https://meshid.online)**
 My portfolio **[Ahmad Hussain](https://knowahmad.meshid.online)**
-
+If you live my work, **[Support](https://supportkori.com/ahm17)** ME🌷
 ⭐ If this template helps you, give the repo a star!
 
 </div>
